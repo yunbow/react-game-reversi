@@ -1,0 +1,36 @@
+.gameInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.score {
+  display: flex;
+  gap: 20px;
+}
+
+.blackScore,
+.whiteScore {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.turnIndicator {
+  font-weight: bold;
+  color: var(--color-destructive);
+}
+
+@media (max-width: 600px) {
+  .gameInfo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .score {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,20 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 2px;
+  margin: 0 auto 20px;
+  width: 400px;
+  height: 400px;
+  background-color: var(--color-muted);
+  padding: 5px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 600px) {
+  .board {
+    width: 300px;
+    height: 300px;
+  }
+}

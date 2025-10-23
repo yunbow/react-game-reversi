@@ -1,0 +1,45 @@
+.cell {
+  background-color: var(--color-accent);
+  border-radius: 2px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cell:hover {
+  filter: brightness(1.1);
+}
+
+.validMove::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-primary);
+  opacity: 0.3;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.disc {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.3s ease;
+}
+
+.black {
+  background-color: var(--color-foreground);
+  box-shadow: var(--shadow-md);
+}
+
+.white {
+  background-color: var(--color-card);
+  box-shadow: var(--shadow-sm);
+}

@@ -1,0 +1,27 @@
+.text {
+  font-family: var(--font-sans);
+  color: var(--color-foreground);
+  line-height: 1.6;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--color-foreground);
+  margin-bottom: 20px;
+}
+
+.score {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.turn {
+  font-weight: bold;
+  color: var(--color-destructive);
+}
+
+.winner {
+  font-size: 24px;
+  color: var(--color-primary-foreground);
+}
